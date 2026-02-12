@@ -1,0 +1,321 @@
+JAMB CHEMISTRY - METALS INDUSTRIAL & ADVANCED SET 17 (35 Questions)
+
+LEVEL 7: INDUSTRIAL - Real-world Applications
+
+1. In blast furnace iron production, the approximate temperature in the combustion zone is:
+A. 1900°C
+B. 500°C
+C. 3000°C
+D. 100°C
+Answer: A
+Explanation: C + O₂ → CO₂ releases intense heat. Needed to reduce Fe₂O₃. Industrial parameter.
+Level: 7 | Taxonomy: Pragmatic
+
+2. The main impurity removed from crude iron in the blast furnace is:
+A. Silicon dioxide (sand) as slag
+B. Carbon
+C. Sulfur
+D. Phosphorus
+Answer: A
+Explanation: CaO + SiO₂ → CaSiO₃ (slag floats, tapped separately). Most abundant impurity. Industrial chemistry.
+Level: 7 | Taxonomy: Pragmatic
+
+3. Wrought iron contains less carbon than cast iron because:
+A. It is worked mechanically, squeezing out impurities
+B. It is made from pure ore
+C. It contains more silicon
+D. It is never heated
+Answer: A
+Explanation: <0.1% C vs 2-4% C in cast iron. Malleable, tough for gates, railings. Material property.
+Level: 7 | Taxonomy: Pragmatic
+
+4. In aluminum production via Hall-Héroult process, the main cost factor is:
+A. Electrical energy
+B. Bauxite cost
+C. Labor
+D. Transportation
+Answer: A
+Explanation: Requires ~15,000 kWh per tonne Al. Energy-intensive. Economic consideration.
+Level: 7 | Taxonomy: Pragmatic
+
+5. Recycling aluminum saves approximately what percentage of energy vs primary production?
+A. 95%
+B. 20%
+C. 50%
+D. 10%
+Answer: A
+Explanation: No need for electrolysis. Just melting (660°C). Major environmental/economic benefit. Sustainability.
+Level: 7 | Taxonomy: Pragmatic
+
+6. Titanium is extracted using the Kroll process because:
+A. TiO₂ is too stable for carbon reduction; requires reactive Mg
+B. It is cheap
+C. It uses water
+D. It is fast
+Answer: A
+Explanation: TiCl₄ + 2Mg → Ti + 2MgCl₂ at 800°C under Ar. Expensive, batch process. Specialized extraction.
+Level: 7 | Taxonomy: Pragmatic
+
+7. Gold is extracted from low-grade ores using:
+A. Cyanide leaching then electrolysis
+B. Blast furnace
+C. Simple panning only
+D. Magnetic separation
+Answer: A
+Explanation: 4Au + 8CN⁻ + O₂ + 2H₂O → 4[Au(CN)₂]⁻ + 4OH⁻. Then reduce. Hydrometallurgy.
+Level: 7 | Taxonomy: Pragmatic
+
+8. Copper is purified to 99.99% using:
+A. Electrolytic refining (impure Cu anode, pure Cu cathode)
+B. Distillation
+C. Crystallization
+D. Magnetic separation
+Answer: A
+Explanation: Impurities fall as anode mud or stay in solution. High purity needed for conductors. Refining method.
+Level: 7 | Taxonomy: Pragmatic
+
+9. The Contact process produces sulfuric acid, needed for metal processing. The catalyst used is:
+A. Vanadium(V) oxide (V₂O₅)
+B. Iron
+C. Platinum
+D. Copper
+Answer: A
+Explanation: 2SO₂ + O₂ ⇌ 2SO₃ with V₂O₅ at 450°C. Used in ore processing, pickling. Industrial catalyst.
+Level: 7 | Taxonomy: Administrative
+
+10. In steel production, the Bessemer/BOF process removes carbon by:
+A. Blowing oxygen through molten iron
+B. Adding more carbon
+C. Cooling slowly
+D. Adding water
+Answer: A
+Explanation: C + O₂ → CO₂ (burns off). Controlled to desired %C. Modern steelmaking.
+Level: 7 | Taxonomy: Pragmatic
+
+11. Stainless steel used in surgical instruments typically contains:
+A. 18% Cr, 8% Ni (18-8 stainless)
+B. 90% Fe only
+C. No chromium
+D. 50% carbon
+Answer: A
+Explanation: Corrosion resistant, non-toxic. Can be sterilized. Medical grade material.
+Level: 7 | Taxonomy: Pragmatic
+
+12. Galvanized iron is used for roofing sheets because:
+A. Zinc coating provides sacrificial protection and barrier
+B. It is lighter
+C. It is transparent
+D. It conducts electricity better
+Answer: A
+Explanation: Zn corrodes first (more reactive). Prevents Fe rust. Construction application.
+Level: 7 | Taxonomy: Pragmatic
+
+13. Alnico magnets (Al-Ni-Co alloys) are used in:
+A. Electric motors and generators
+B. Food packaging
+C. Water pipes
+D. Window frames
+Answer: A
+Explanation: Strong permanent magnetism. High temperature stability. Functional alloy.
+Level: 7 | Taxonomy: Pragmatic
+
+14. Lithium batteries are preferred in electric vehicles because:
+A. Lithium has very low density and high electrode potential
+B. Lithium is heavy
+C. Lithium is cheap
+D. Lithium is unreactive
+Answer: A
+Explanation: High energy density. Li⁺/Li = -3.04V. Lightweight. Energy storage technology.
+Level: 7 | Taxonomy: Pragmatic
+
+15. Lead-acid batteries use lead and lead dioxide because:
+A. They provide reversible redox reactions at suitable voltage
+B. They are the lightest metals
+C. They don't conduct electricity
+D. They are very expensive
+Answer: A
+Explanation: Pb + PbO₂ + 2H₂SO₄ ⇌ 2PbSO₄ + 2H₂O. ~2V per cell. Automotive battery.
+Level: 7 | Taxonomy: Pragmatic
+
+16. Mercury is being phased out of thermometers because:
+A. It is toxic and bioaccumulates
+B. It is too expensive
+C. It doesn't expand
+D. It is radioactive
+Answer: A
+Explanation: Vapor harmful. Minamata disease. Environmental/health concern.
+Level: 7 | Taxonomy: Pragmatic
+
+17. Copper wiring is used in electrical applications because:
+A. Excellent conductivity and ductility
+B. It is magnetic
+C. It is an insulator
+D. It is the cheapest metal
+Answer: A
+Explanation: Second best conductor (after Ag). Can be drawn into thin wires. Electrical engineering.
+Level: 7 | Taxonomy: Pragmatic
+
+18. Aluminum is used in aircraft construction because:
+A. Low density with good strength (especially when alloyed)
+B. It is magnetic
+C. It is transparent
+D. It is the hardest metal
+Answer: A
+Explanation: Duralumin (Al-Cu-Mg) has high strength:weight ratio. Aerospace material.
+Level: 7 | Taxonomy: Pragmatic
+
+19. Catalytic converters in cars use:
+A. Platinum, palladium, rhodium to oxidize CO and reduce NOₓ
+B. Iron only
+C. Aluminum
+D. Zinc
+Answer: A
+Explanation: 2CO + O₂ → 2CO₂. 2NO → N₂ + O₂ on catalyst surface. Emission control.
+Level: 7 | Taxonomy: Pragmatic
+
+20. Magnesium is extracted by electrolysis of molten MgCl₂ from:
+A. Seawater (after precipitation as Mg(OH)₂)
+B. Bauxite
+C. Hematite
+D. Pure sand
+Answer: A
+Explanation: Abundant Mg²⁺ in ocean. Precipitate with Ca(OH)₂, convert to MgCl₂. Dow process.
+Level: 7 | Taxonomy: Pragmatic
+
+21. Zinc is used in dry cell batteries because:
+A. It acts as anode, readily oxidized
+B. It is very stable
+C. It doesn't react
+D. It is transparent
+Answer: A
+Explanation: Zn → Zn²⁺ + 2e⁻ provides electrons. MnO₂ cathode. Primary cell chemistry.
+Level: 7 | Taxonomy: Pragmatic
+
+22. Silver is used in mirrors rather than aluminum because:
+A. Higher reflectivity (~95% vs ~90%)
+B. It is cheaper
+C. It is lighter
+D. It doesn't tarnish
+Answer: A
+Explanation: Best visible light reflector. Ag coating on glass. Optical application.
+Level: 7 | Taxonomy: Pragmatic
+
+23. Sodium vapor lamps produce yellow light because:
+A. Sodium's characteristic emission spectrum
+B. They contain yellow glass
+C. They are painted yellow
+D. They use yellow electricity
+Answer: A
+Explanation: Na D-line (589 nm) emission. Energy-efficient street lighting. Spectroscopy application.
+Level: 7 | Taxonomy: Pragmatic
+
+24. Iron railings are often painted to prevent:
+A. Oxidation (rusting) by creating barrier to O₂ and moisture
+B. Theft
+C. Electrical conduction
+D. Magnetism
+Answer: A
+Explanation: Paint seals surface. Maintenance practice. Corrosion prevention.
+Level: 7 | Taxonomy: Pragmatic
+
+25. The addition of chromium to steel makes it stainless by:
+A. Forming invisible Cr₂O₃ protective layer
+B. Making it softer
+C. Changing its color to white
+D. Reducing its strength
+Answer: A
+Explanation: Self-healing oxide layer. Prevents Fe oxidation. Passivation mechanism.
+Level: 7 | Taxonomy: Pragmatic
+
+
+LEVEL 8: RHETORICAL - Subject Terminology Mastery
+
+26. "Malleable" means a metal can be:
+A. Hammered into thin sheets without breaking
+B. Drawn into wires
+C. Dissolved in acid
+D. Magnetized
+Answer: A
+Explanation: Au can be hammered to <0.0001mm. Distinguishes from ductile (wire-drawing). Property definition.
+Level: 8 | Taxonomy: Administrative
+
+27. "Ductile" means a metal can be:
+A. Drawn into wires
+B. Hammered into sheets
+C. Dissolved
+D. Burned
+Answer: A
+Explanation: Cu can be drawn into very thin wire. Plasticity property. Terminology.
+Level: 8 | Taxonomy: Administrative
+
+28. An "amphoteric" metal oxide reacts with:
+A. Both acids and bases
+B. Acids only
+C. Bases only
+D. Neither acids nor bases
+Answer: A
+Explanation: Al₂O₃, ZnO, PbO. Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O. Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O. Chemical behavior classification.
+Level: 8 | Taxonomy: Administrative
+
+29. "Native metal" refers to metals found:
+A. In uncombined (elemental) state in nature
+B. Only in Africa
+C. Only in compounds
+D. Made artificially
+Answer: A
+Explanation: Gold nuggets, silver, copper (rarely). Low reactivity. Geological occurrence.
+Level: 8 | Taxonomy: Administrative
+
+30. "Passivation" is the process of:
+A. Forming protective oxide layer that prevents further reaction
+B. Complete dissolution
+C. Increasing reactivity
+D. Removing all oxygen
+Answer: A
+Explanation: Al, Cr, Ti form stable oxide films. Apparent inertness despite reactivity. Surface chemistry term.
+Level: 8 | Taxonomy: Administrative
+
+31. A "sacrificial anode" in corrosion prevention is:
+A. More reactive metal that corrodes instead of protected metal
+B. Less reactive metal
+C. Non-metal
+D. Paint layer
+Answer: A
+Explanation: Mg blocks on ships/pipelines. Zn on galvanized Fe. Electrochemical protection method.
+Level: 8 | Taxonomy: Administrative
+
+32. "Calcination" in metallurgy means:
+A. Heating ore in limited air to remove volatile impurities
+B. Melting metal
+C. Adding calcium
+D. Cooling rapidly
+Answer: A
+Explanation: CaCO₃ → CaO + CO₂. Removes H₂O, CO₂. Pre-reduction step. Process definition.
+Level: 8 | Taxonomy: Administrative
+
+33. "Smelting" refers to:
+A. Heating ore with reducing agent to extract metal
+B. Polishing metal
+C. Mixing metals
+D. Dissolving in acid
+Answer: A
+Explanation: Fe₂O₃ + 3CO → 2Fe + 3CO₂ in blast furnace. Metal extraction process.
+Level: 8 | Taxonomy: Administrative
+
+34. "Annealing" is a heat treatment that:
+A. Softens metal by slow cooling, relieving internal stress
+B. Hardens metal rapidly
+C. Melts metal completely
+D. Oxidizes metal
+Answer: A
+Explanation: Heat then slow cool. Recrystallization. Improves workability. Metallurgical process.
+Level: 8 | Taxonomy: Administrative
+
+35. "Tempering" steel involves:
+A. Reheating hardened steel to reduce brittleness
+B. Making it softer than annealing
+C. Complete melting
+D. Adding more carbon
+Answer: A
+Explanation: Heat to intermediate temp after quenching. Balances hardness and toughness. Heat treatment terminology.
+Level: 8 | Taxonomy: Administrative

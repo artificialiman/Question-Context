@@ -1,0 +1,316 @@
+JAMB CHEMISTRY - pH, SOLUBILITY & ACTIVITY SERIES SET 9 (35 Questions)
+
+1. pH scale ranges from 0-14. pH = 7 at 25°C means:
+A. [H⁺] = [OH⁻] = 10⁻⁷ M (neutral)
+B. Acidic
+C. Basic
+D. No ions present
+Answer: A
+Explanation: pH = -log[H⁺]. At pH 7, [H⁺] = 10⁻⁷. Kw = [H⁺][OH⁻] = 10⁻¹⁴, so [OH⁻] = 10⁻⁷. Equal concentrations = neutral.
+Level: 7 | Taxonomy: Mathematical
+
+2. pH of 0.01 M HCl solution is:
+A. 2
+B. 1
+C. 12
+D. 14
+Answer: A
+Explanation: HCl strong acid, complete dissociation. [H⁺] = 0.01 = 10⁻². pH = -log(10⁻²) = 2. Strong acid pH calculation.
+Level: 6 | Taxonomy: Mathematical
+
+3. pH of 0.01 M NaOH solution is:
+A. 12
+B. 2
+C. 7
+D. 14
+Answer: A
+Explanation: [OH⁻] = 0.01 = 10⁻². pOH = 2. pH = 14-2 = 12. Strong base pH calculation.
+Level: 6 | Taxonomy: Mathematical
+
+4. Buffer solution resists pH change. Which is a buffer?
+A. CH₃COOH + CH₃COONa (weak acid + conjugate base)
+B. HCl + NaCl
+C. NaOH + NaCl
+D. H₂O only
+Answer: A
+Explanation: Weak acid-conjugate base pair. Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]). Buffer system identification.
+Level: 7 | Taxonomy: Analytical
+
+5. pH of buffer with equal concentrations of CH₃COOH (Ka=1.8×10⁻⁵) and CH₃COONa:
+A. 4.74
+B. 7.00
+C. 9.26
+D. 2.37
+Answer: A
+Explanation: pH = pKa + log(1) = pKa = -log(1.8×10⁻⁵) = 4.74. Equal concentrations: log term = 0. Buffer pH calculation.
+Level: 7 | Taxonomy: Mathematical
+
+6. Adding small amount of HCl to buffer (CH₃COOH/CH₃COONa):
+A. pH decreases slightly (H⁺ consumed by CH₃COO⁻)
+B. pH unchanged
+C. pH increases
+D. Buffer destroyed
+Answer: A
+Explanation: CH₃COO⁻ + H⁺ → CH₃COOH. Ratio changes slightly. pH change minimized but not zero. Buffer action mechanism.
+Level: 7 | Taxonomy: Analytical
+
+7. Solubility product Ksp for AgCl: AgCl ⇌ Ag⁺ + Cl⁻. If Ksp = 1.8×10⁻¹⁰, solubility in mol/dm³?
+A. 1.34×10⁻⁵ M
+B. 1.8×10⁻¹⁰ M
+C. 3.6×10⁻⁵ M
+D. 9×10⁻⁶ M
+Answer: A
+Explanation: Ksp = [Ag⁺][Cl⁻] = s×s = s². s = √(1.8×10⁻¹⁰) = 1.34×10⁻⁵ M. Solubility from Ksp.
+Level: 7 | Taxonomy: Mathematical
+
+8. Ksp for PbCl₂: PbCl₂ ⇌ Pb²⁺ + 2Cl⁻. If Ksp = 1.7×10⁻⁵, expression is:
+A. Ksp = [Pb²⁺][Cl⁻]² = s(2s)² = 4s³
+B. Ksp = [Pb²⁺][Cl⁻] = s²
+C. Ksp = [Pb²⁺]²[Cl⁻]
+D. Ksp = [PbCl₂]
+Answer: A
+Explanation: Stoichiometry: 1:2 ratio. If s = solubility of PbCl₂, [Pb²⁺]=s, [Cl⁻]=2s. Ksp expression with stoichiometry.
+Level: 8 | Taxonomy: Mathematical
+
+9. Common ion effect: Adding NaCl to saturated AgCl solution:
+A. Decreases AgCl solubility (shifts equilibrium left)
+B. Increases solubility
+C. No effect
+D. AgCl dissolves completely
+Answer: A
+Explanation: Le Chatelier: increasing [Cl⁻] shifts AgCl ⇌ Ag⁺ + Cl⁻ to left. More precipitation. Common ion principle.
+Level: 7 | Taxonomy: Analytical
+
+10. Solubility rules: Which is soluble?
+A. NaCl, KNO₃ (all sodium, potassium, nitrate salts soluble)
+B. AgCl
+C. BaSO₄
+D. PbSO₄
+Answer: A
+Explanation: Group 1 salts, nitrates, acetates always soluble. Most Cl⁻ soluble except Ag⁺, Pb²⁺, Hg₂²⁺. Solubility guidelines.
+Level: 6 | Taxonomy: Administrative
+
+11. Which sulfate is INSOLUBLE?
+A. BaSO₄ (barium sulfate)
+B. Na₂SO₄
+C. K₂SO₄
+D. (NH₄)₂SO₄
+Answer: A
+Explanation: Most sulfates soluble except Ba²⁺, Sr²⁺, Pb²⁺. BaSO₄ used in qualitative test for SO₄²⁻. Exception to solubility rule.
+Level: 6 | Taxonomy: Administrative
+
+12. Which carbonate is SOLUBLE?
+A. Na₂CO₃, K₂CO₃ (Group 1 carbonates)
+B. CaCO₃
+C. BaCO₃
+D. MgCO₃
+Answer: A
+Explanation: Most carbonates insoluble except Group 1 and NH₄⁺. CaCO₃ forms limestone/marble. Solubility pattern.
+Level: 6 | Taxonomy: Administrative
+
+13. Activity series for metals: K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Ag > Au. Most reactive?
+A. Potassium (K)
+B. Gold (Au)
+C. Hydrogen (H)
+D. Copper (Cu)
+Answer: A
+Explanation: Reactivity decreases down series. K reacts violently with water. Au unreactive (noble metal). Reactivity ranking.
+Level: 6 | Taxonomy: Administrative
+
+14. Can Fe displace Cu from CuSO₄ solution?
+A. Yes (Fe higher in series than Cu)
+B. No (Cu more reactive)
+C. Only at high temperature
+D. Never
+Answer: A
+Explanation: Fe + CuSO₄ → FeSO₄ + Cu. More reactive metal displaces less reactive. Displacement reaction prediction.
+Level: 6 | Taxonomy: Analytical
+
+15. Which metal does NOT react with dilute HCl?
+A. Copper (below H in series)
+B. Zinc
+C. Magnesium
+D. Iron
+Answer: A
+Explanation: Metals below H cannot displace H⁺ from acids. Cu + HCl → no reaction. Zn/Mg/Fe produce H₂. Activity series application.
+Level: 7 | Taxonomy: Analytical
+
+16. Standard electrode potential E°: More positive E° means:
+A. Stronger oxidizing agent (readily reduced)
+B. Stronger reducing agent
+C. Less reactive
+D. No meaning
+Answer: A
+Explanation: High E°: readily gains electrons (reduced). Low/negative E°: readily loses electrons (oxidized). Electrochemical series.
+Level: 7 | Taxonomy: Analytical
+
+17. E° values: Zn²⁺/Zn = -0.76V, Cu²⁺/Cu = +0.34V. Which is better reducing agent?
+A. Zn (lower E°, more easily oxidized)
+B. Cu
+C. Both equal
+D. Neither
+Answer: A
+Explanation: Negative E° indicates tendency to lose electrons. Zn → Zn²⁺ + 2e⁻ more favorable. Reducing agent strength.
+Level: 7 | Taxonomy: Analytical
+
+18. Cell potential E°cell = E°cathode - E°anode. For Zn/Cu cell:
+A. +1.10 V
+B. -1.10 V
+C. +0.42 V
+D. -0.42 V
+Answer: A
+Explanation: Cathode (reduction): Cu²⁺ + 2e⁻ → Cu (+0.34V). Anode (oxidation): Zn → Zn²⁺ + 2e⁻ (-0.76V). E° = 0.34-(-0.76) = 1.10V. Galvanic cell calculation.
+Level: 7 | Taxonomy: Mathematical
+
+19. Nernst equation: E = E° - (0.059/n)logQ. If Q > 1 (products > reactants):
+A. E < E° (cell potential decreases)
+B. E > E°
+C. E = E°
+D. E = 0
+Answer: A
+Explanation: logQ positive when Q>1. Subtracting positive value reduces E. Concentration effect on EMF.
+Level: 8 | Taxonomy: Analytical
+
+20. Indicator phenolphthalein: colorless in acid, pink in base. Transition range pH 8-10. In pH 5 solution:
+A. Colorless
+B. Pink
+C. Blue
+D. Yellow
+Answer: A
+Explanation: pH 5 < 8 (acidic range). Phenolphthalein colorless. Methyl orange (3-4.5) better for strong acid-weak base. Indicator selection.
+Level: 6 | Taxonomy: Pragmatic
+
+21. Methyl orange: red in acid (pH < 3.1), yellow in base (pH > 4.4). Best for:
+A. Strong acid - strong base (endpoint pH ~3-4)
+B. Weak acid - strong base
+C. Weak acid - weak base
+D. Buffer solutions
+Answer: A
+Explanation: Endpoint near pH 3-4. Phenolphthalein (8-10) for weak acid-strong base. Matching indicator to titration.
+Level: 7 | Taxonomy: Analytical
+
+22. Hydrolysis: NH₄Cl in water produces:
+A. Acidic solution (NH₄⁺ → NH₃ + H⁺)
+B. Basic solution
+C. Neutral solution
+D. No change
+Answer: A
+Explanation: Salt of strong acid (HCl) + weak base (NH₃). Weak base cation hydrolyzes: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. pH < 7. Salt hydrolysis.
+Level: 7 | Taxonomy: Analytical
+
+23. CH₃COONa in water produces:
+A. Basic solution (CH₃COO⁻ + H₂O → CH₃COOH + OH⁻)
+B. Acidic solution
+C. Neutral solution
+D. Precipitate
+Answer: A
+Explanation: Salt of weak acid (CH₃COOH) + strong base (NaOH). Weak acid anion hydrolyzes. pH > 7. Anionic hydrolysis.
+Level: 7 | Taxonomy: Analytical
+
+24. NaCl in water produces:
+A. Neutral solution (no hydrolysis)
+B. Acidic solution
+C. Basic solution
+D. Precipitate
+Answer: A
+Explanation: Salt of strong acid + strong base. Neither ion hydrolyzes significantly. pH = 7. Non-hydrolyzing salt.
+Level: 6 | Taxonomy: Analytical
+
+25. Lewis acid is:
+A. Electron pair acceptor (e.g., BF₃, AlCl₃)
+B. Proton donor
+C. Electron pair donor
+D. Base
+Answer: A
+Explanation: Broader than Brønsted. BF₃ has empty orbital, accepts electron pair. Lewis acid-base theory.
+Level: 7 | Taxonomy: Analytical
+
+26. Lewis base is:
+A. Electron pair donor (e.g., NH₃, OH⁻)
+B. Proton acceptor only
+C. Electron acceptor
+D. Acid
+Answer: A
+Explanation: Has lone pair to donate. NH₃ + BF₃ → H₃N:BF₃. Coordinate bond formation. Lewis concept.
+Level: 7 | Taxonomy: Analytical
+
+27. Amphoteric substance can act as:
+A. Both acid and base (e.g., H₂O, Al(OH)₃)
+B. Only acid
+C. Only base
+D. Neither
+Answer: A
+Explanation: H₂O + HCl → H₃O⁺ (base). H₂O + NH₃ → OH⁻ + NH₄⁺ (acid). Al(OH)₃ + HCl or NaOH both react. Dual behavior.
+Level: 7 | Taxonomy: Analytical
+
+28. Conjugate acid-base pair differs by:
+A. One proton (H⁺)
+B. Two protons
+C. Electron
+D. Neutron
+Answer: A
+Explanation: HCl/Cl⁻, NH₄⁺/NH₃, H₂O/OH⁻. Acid loses H⁺ → conjugate base. Base gains H⁺ → conjugate acid. Brønsted pairs.
+Level: 6 | Taxonomy: Administrative
+
+29. Strong acid has:
+A. Weak conjugate base (e.g., HCl → Cl⁻ very weak base)
+B. Strong conjugate base
+C. No conjugate base
+D. Neutral conjugate
+Answer: A
+Explanation: Complete dissociation means reverse (Cl⁻ accepting H⁺) very unfavorable. Inverse strength relationship.
+Level: 7 | Taxonomy: Analytical
+
+30. pKa + pKb = 14 (at 25°C) for conjugate pair. If Ka = 1.8×10⁻⁵ for CH₃COOH, find Kb for CH₃COO⁻:
+A. 5.6×10⁻¹⁰
+B. 1.8×10⁻⁵
+C. 1×10⁻¹⁴
+D. 5.6×10⁻⁹
+Answer: A
+Explanation: Ka×Kb = Kw = 10⁻¹⁴. Kb = 10⁻¹⁴/(1.8×10⁻⁵) = 5.6×10⁻¹⁰. Conjugate relationship calculation.
+Level: 8 | Taxonomy: Mathematical
+
+31. Equivalence point in titration is when:
+A. Moles acid = moles base (stoichiometric neutralization)
+B. pH = 7 always
+C. Color change occurs
+D. Reaction starts
+Answer: A
+Explanation: Chemically equivalent amounts reacted. pH at equivalence depends on salt formed (not always 7). Endpoint vs equivalence.
+Level: 7 | Taxonomy: Analytical
+
+32. 25 cm³ of 0.1M HCl neutralizes 50 cm³ of NaOH. Molarity of NaOH?
+A. 0.05 M
+B. 0.1 M
+C. 0.2 M
+D. 0.025 M
+Answer: A
+Explanation: Moles HCl = 0.1×0.025 = 0.0025. 1:1 ratio. Moles NaOH = 0.0025. M = 0.0025/0.05 = 0.05M. Titration calculation.
+Level: 6 | Taxonomy: Mathematical
+
+33. Redox titration: MnO₄⁻ (purple) + Fe²⁺ → Mn²⁺ (pale pink) + Fe³⁺. Self-indicator because:
+A. MnO₄⁻ intense color disappears at endpoint
+B. External indicator needed
+C. No color change
+D. Precipitate forms
+Answer: A
+Explanation: Excess MnO₄⁻ gives purple. At equivalence, all reduced (colorless Mn²⁺). First excess drop = pink endpoint. Self-indicating reaction.
+Level: 7 | Taxonomy: Analytical
+
+34. Hard water contains:
+A. Ca²⁺ and Mg²⁺ ions (form scum with soap)
+B. Na⁺ ions
+C. Pure H₂O
+D. Acids
+Answer: A
+Explanation: Temporary (Ca(HCO₃)₂, removed by boiling) and permanent (CaSO₄, needs Na₂CO₃/ion exchange). Water quality chemistry.
+Level: 6 | Taxonomy: Administrative
+
+35. Water softening by ion exchange uses:
+A. Resin (exchanges Ca²⁺/Mg²⁺ for Na⁺)
+B. Filtration only
+C. Boiling only
+D. Chlorination
+Answer: A
+Explanation: Zeolite or resin: 2RNa + Ca²⁺ → R₂Ca + 2Na⁺. Regenerated with NaCl. Hard water treatment method.
+Level: 7 | Taxonomy: Pragmatic

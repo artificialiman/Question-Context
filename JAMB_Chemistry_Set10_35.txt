@@ -1,0 +1,316 @@
+JAMB CHEMISTRY - MINERAL CHEMISTRY & OXIDATION STATES SET 10 (35 Questions)
+
+1. Limestone (CaCO₃) thermally decomposes:
+A. CaCO₃ → CaO + CO₂ (calcination)
+B. CaCO₃ → Ca + CO + O₂
+C. No decomposition
+D. Forms CaSO₄
+Answer: A
+Explanation: Heating above 900°C. CaO (quicklime) used in cement, mortar. Thermal decomposition of carbonate.
+Level: 6 | Taxonomy: Administrative
+
+2. Quicklime (CaO) reacts with water forming:
+A. Ca(OH)₂ (slaked lime, exothermic)
+B. CaCO₃
+C. CaCl₂
+D. No reaction
+Answer: A
+Explanation: CaO + H₂O → Ca(OH)₂ + heat. Slaking process. Used in construction, agriculture (lime water). Hydration reaction.
+Level: 6 | Taxonomy: Administrative
+
+3. Lime water (Ca(OH)₂) test for CO₂:
+A. CO₂ + Ca(OH)₂ → CaCO₃ (white precipitate) + H₂O
+B. No reaction
+C. Colored gas
+D. Explosion
+Answer: A
+Explanation: Milky appearance. Excess CO₂: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂ (soluble, clear). Qualitative CO₂ test.
+Level: 6 | Taxonomy: Pragmatic
+
+4. Gypsum (CaSO₄·2H₂O) heated forms:
+A. Plaster of Paris (CaSO₄·½H₂O) at 120°C
+B. CaO
+C. CaCl₂
+D. No change
+Answer: A
+Explanation: Partial dehydration. Plaster of Paris + water → sets back to gypsum (hardens). Construction material chemistry.
+Level: 7 | Taxonomy: Pragmatic
+
+5. Glass is made from:
+A. SiO₂ + Na₂CO₃ + CaCO₃ (fused at high temperature)
+B. Pure SiO₂ only
+C. Only NaCl
+D. Organic compounds
+Answer: A
+Explanation: Soda-lime glass. Silicates (Na₂SiO₃, CaSiO₃) + unreacted SiO₂. Amorphous solid. Industrial silicate chemistry.
+Level: 6 | Taxonomy: Administrative
+
+6. Cement contains:
+A. Calcium silicates and aluminates (CaO, SiO₂, Al₂O₃)
+B. Pure CaCO₃
+C. Only sand
+D. Organic polymers
+Answer: A
+Explanation: Portland cement: heat limestone + clay. Complex hydration reactions produce strength. Building material chemistry.
+Level: 6 | Taxonomy: Administrative
+
+7. Bleaching powder (Ca(OCl)₂·CaCl₂·Ca(OH)₂) prepared by:
+A. Cl₂ gas passed over slaked lime Ca(OH)₂
+B. Heating CaCl₂
+C. Dissolving Ca in water
+D. Electrolysis of CaCl₂
+Answer: A
+Explanation: 2Ca(OH)₂ + 2Cl₂ → Ca(OCl)₂ + CaCl₂ + 2H₂O. Releases Cl₂ in presence of acid (bleaching). Industrial chlorine compound.
+Level: 7 | Taxonomy: Pragmatic
+
+8. Chlorine water exposure to sunlight:
+A. 2Cl₂ + 2H₂O → 4HCl + O₂ (photochemical decomposition)
+B. No change
+C. Forms Cl⁻ only
+D. Forms H₂
+Answer: A
+Explanation: Light decomposes HOCl. Store in dark bottles. Photolysis reaction.
+Level: 7 | Taxonomy: Analytical
+
+9. Hydrogen peroxide (H₂O₂) acts as:
+A. Both oxidizing and reducing agent (depending on conditions)
+B. Only oxidizing
+C. Only reducing
+D. Neutral
+Answer: A
+Explanation: Oxidizing: H₂O₂ + 2I⁻ → I₂ + 2OH⁻. Reducing: H₂O₂ + Cl₂ → 2HCl + O₂. Oxygen in -1 state can go to -2 or 0. Amphoteric redox behavior.
+Level: 8 | Taxonomy: Analytical
+
+10. Oxidation state of S in SO₂, SO₃, H₂S, H₂SO₄:
+A. +4, +6, -2, +6
+B. +2, +3, -2, +4
+C. All +4
+D. All -2
+Answer: A
+Explanation: S can range from -2 to +6. Multiple oxidation states characteristic of non-metals. Variable valency.
+Level: 7 | Taxonomy: Mathematical
+
+11. Oxidation state of Cl in HCl, Cl₂, HClO, HClO₃, HClO₄:
+A. -1, 0, +1, +5, +7
+B. All -1
+C. All +1
+D. +1, 0, -1, +3, +5
+Answer: A
+Explanation: Cl oxidation states: -1 to +7. Higher states with oxygen. Perchloric acid (HClO₄) strongest. Halogen oxidation flexibility.
+Level: 7 | Taxonomy: Mathematical
+
+12. Oxidation state of P in PH₃, P₄, H₃PO₃, H₃PO₄:
+A. -3, 0, +3, +5
+B. +3, 0, +5, +7
+C. All -3
+D. All +5
+Answer: A
+Explanation: P ranges from -3 to +5. Phosphorous acid (+3) vs phosphoric acid (+5). Phosphorus oxidation range.
+Level: 7 | Taxonomy: Mathematical
+
+13. Which is strongest oxidizing agent?
+A. F₂ (highest electronegativity, strongest oxidizer)
+B. Cl₂
+C. Br₂
+D. I₂
+Answer: A
+Explanation: Oxidizing power: F₂ > Cl₂ > Br₂ > I₂. Most readily gains electrons. Periodic trend.
+Level: 6 | Taxonomy: Analytical
+
+14. Disproportionation reaction is:
+A. Same element simultaneously oxidized and reduced (e.g., Cl₂ + H₂O)
+B. Only oxidation
+C. Only reduction
+D. No electron transfer
+Answer: A
+Explanation: Cl₂ + H₂O → HCl + HOCl. Cl: 0 → -1 (reduced) and 0 → +1 (oxidized). Self-redox.
+Level: 8 | Taxonomy: Analytical
+
+15. Sodium thiosulfate (Na₂S₂O₃) reacts with I₂:
+A. 2S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2I⁻ (iodometric titration)
+B. No reaction
+C. Forms SO₂
+D. Forms S only
+Answer: A
+Explanation: Thiosulfate oxidized to tetrathionate. I₂ reduced to I⁻. Used in iodine titrations. Redox titration reaction.
+Level: 7 | Taxonomy: Analytical
+
+16. Oxidation state of Mn in KMnO₄:
+A. +7
+B. +4
+C. +2
+D. +6
+Answer: A
+Explanation: 1(+1) + Mn + 4(-2) = 0. Mn = +7. Highest for Mn. Strong oxidizing agent (purple color). Permanganate chemistry.
+Level: 6 | Taxonomy: Mathematical
+
+17. MnO₄⁻ in acidic medium reduced to:
+A. Mn²⁺ (colorless/pale pink)
+B. MnO₂
+C. MnO₄²⁻
+D. Mn
+Answer: A
+Explanation: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Change +7 to +2. Complete reduction in acidic conditions.
+Level: 7 | Taxonomy: Analytical
+
+18. MnO₄⁻ in neutral/slightly alkaline medium reduced to:
+A. MnO₂ (brown precipitate)
+B. Mn²⁺
+C. MnO₄²⁻
+D. Mn⁰
+Answer: A
+Explanation: MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻. +7 to +4. Partial reduction. pH-dependent product.
+Level: 7 | Taxonomy: Analytical
+
+19. Dichromate (Cr₂O₇²⁻) in acidic medium reduced to:
+A. Cr³⁺ (green)
+B. Cr²⁺
+C. CrO₄²⁻
+D. Cr⁶⁺
+Answer: A
+Explanation: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O. Orange to green color change. Cr(VI) to Cr(III). Chromate reduction.
+Level: 7 | Taxonomy: Analytical
+
+20. Qualitative test for SO₃²⁻ (sulfite):
+A. Add dilute acid → SO₂ gas (pungent smell, turns dichromate green)
+B. No test
+C. Forms precipitate only
+D. Color change to blue
+Answer: A
+Explanation: SO₃²⁻ + 2H⁺ → H₂O + SO₂. SO₂ reduces Cr₂O₇²⁻ (orange) to Cr³⁺ (green). Sulfite identification.
+Level: 7 | Taxonomy: Pragmatic
+
+21. Qualitative test for CO₃²⁻ (carbonate):
+A. Add dilute acid → CO₂ gas (effervescence, turns lime water milky)
+B. No test
+C. Forms colored solution
+D. Explosion
+Answer: A
+Explanation: CO₃²⁻ + 2H⁺ → H₂O + CO₂. Pass through Ca(OH)₂. Carbonate test.
+Level: 6 | Taxonomy: Pragmatic
+
+22. Flame test: Na⁺ gives:
+A. Golden yellow flame
+B. Brick red
+C. Lilac
+D. Green
+Answer: A
+Explanation: Characteristic emission spectrum. Na D-lines. Qualitative cation test.
+Level: 5 | Taxonomy: Administrative
+
+23. Flame test: K⁺ gives:
+A. Lilac (violet) flame
+B. Yellow
+C. Red
+D. Blue
+Answer: A
+Explanation: View through cobalt glass (filters Na yellow). Potassium identification.
+Level: 5 | Taxonomy: Administrative
+
+24. Flame test: Ca²⁺ gives:
+A. Brick red flame
+B. Yellow
+C. Green
+D. Lilac
+Answer: A
+Explanation: Calcium characteristic color. Qualitative test.
+Level: 5 | Taxonomy: Administrative
+
+25. Flame test: Cu²⁺ gives:
+A. Blue-green flame
+B. Red
+C. Yellow
+D. Colorless
+Answer: A
+Explanation: Copper compounds. Bluish-green emission.
+Level: 5 | Taxonomy: Administrative
+
+26. Precipitate test: White ppt soluble in excess NH₃ suggests:
+A. AgCl (forms [Ag(NH₃)₂]⁺ complex)
+B. BaSO₄
+C. PbSO₄
+D. AgI
+Answer: A
+Explanation: AgCl + 2NH₃ → [Ag(NH₃)₂]Cl (soluble). AgBr partly soluble. AgI insoluble in NH₃. Complex formation test.
+Level: 7 | Taxonomy: Pragmatic
+
+27. Blue precipitate Cu(OH)₂ dissolves in excess NH₃ forming:
+A. [Cu(NH₃)₄]²⁺ (deep blue complex, tetraamminecopper(II))
+B. CuO
+C. Cu
+D. CuSO₄
+Answer: A
+Explanation: Ligand substitution: H₂O replaced by NH₃. Characteristic deep blue. Copper qualitative test.
+Level: 7 | Taxonomy: Pragmatic
+
+28. Green precipitate suggests presence of:
+A. Fe²⁺ (forming Fe(OH)₂, oxidizes to brown Fe(OH)₃ in air)
+B. Cu²⁺
+C. Al³⁺
+D. Zn²⁺
+Answer: A
+Explanation: Fe(OH)₂ initially green/grey, turns brown (Fe(OH)₃) on oxidation. Iron(II) test.
+Level: 6 | Taxonomy: Pragmatic
+
+29. Brown precipitate (rusty) suggests:
+A. Fe³⁺ (forming Fe(OH)₃)
+B. Fe²⁺
+C. Cu²⁺
+D. Ag⁺
+Answer: A
+Explanation: Ferric hydroxide. Reddish-brown gelatinous precipitate. Iron(III) identification.
+Level: 6 | Taxonomy: Pragmatic
+
+30. White precipitate soluble in excess NaOH suggests:
+A. Al(OH)₃ or Zn(OH)₂ (amphoteric hydroxides)
+B. AgCl
+C. BaSO₄
+D. CaCO₃
+Answer: A
+Explanation: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ (aluminate). Zn(OH)₂ + 2OH⁻ → [Zn(OH)₄]²⁻ (zincate). Amphoteric test.
+Level: 7 | Taxonomy: Pragmatic
+
+31. Test for NH₄⁺ (ammonium):
+A. Add NaOH, heat → NH₃ gas (pungent, turns red litmus blue)
+B. Add acid
+C. Flame test
+D. No test
+Answer: A
+Explanation: NH₄⁺ + OH⁻ → NH₃ + H₂O. Gas detected by smell or damp red litmus (turns blue). Ammonium test.
+Level: 6 | Taxonomy: Pragmatic
+
+32. Fehling's solution (Cu²⁺ complex) test for:
+A. Reducing sugars/aldehydes (forms red Cu₂O precipitate)
+B. Ketones
+C. Alkanes
+D. Aromatics
+Answer: A
+Explanation: RCHO + 2Cu²⁺ + 5OH⁻ → RCOO⁻ + Cu₂O + 3H₂O. Blue to red. Distinguishes aldehydes from ketones. Organic functional group test.
+Level: 7 | Taxonomy: Pragmatic
+
+33. Iodoform test: CH₃CO- group + I₂ + NaOH gives:
+A. Yellow precipitate CHI₃ (iodoform)
+B. No reaction
+C. Blue color
+D. White precipitate
+Answer: A
+Explanation: Methyl ketones or CH₃CH(OH)- compounds. Yellow crystals, characteristic smell. Structural identification test.
+Level: 7 | Taxonomy: Pragmatic
+
+34. Lucas reagent (ZnCl₂ + HCl) distinguishes alcohols. Tertiary alcohol:
+A. Immediate cloudiness (forms alkyl chloride instantly)
+B. Cloudiness after heating
+C. No reaction
+D. Color change only
+Answer: A
+Explanation: 3° > 2° > 1° in reactivity toward substitution. Carbocation stability. Alcohol classification test.
+Level: 7 | Taxonomy: Pragmatic
+
+35. Borax bead test: Cu²⁺ salts give:
+A. Blue-green bead (in oxidizing flame)
+B. Red bead
+C. Yellow bead
+D. Colorless
+Answer: A
+Explanation: Na₂B₄O₇ + metal → colored metaborate. Colored bead indicates metal. Classical qualitative analysis.
+Level: 6 | Taxonomy: Pragmatic

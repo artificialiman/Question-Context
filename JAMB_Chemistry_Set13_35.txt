@@ -1,0 +1,316 @@
+JAMB CHEMISTRY - ADVANCED APPLICATIONS SET 13 (35 Questions)
+
+1. A solution has pH 3. If diluted 100 times, new pH is approximately:
+A. 5
+B. 3
+C. 7
+D. 1
+Answer: A
+Explanation: [H⁺] = 10⁻³. After dilution: 10⁻⁵. pH ≈ 5. (Note: exact is 4.95 due to autoionization contribution). Dilution effect on pH.
+Level: 7 | Taxonomy: Mathematical
+
+2. Buffer with 0.2M CH₃COOH and 0.1M CH₃COONa. Ka=1.8×10⁻⁵. Calculate pH:
+A. 4.44
+B. 4.74
+C. 5.04
+D. 4.14
+Answer: A
+Explanation: pH = pKa + log([salt]/[acid]) = 4.74 + log(0.1/0.2) = 4.74 - 0.30 = 4.44. Henderson-Hasselbalch.
+Level: 7 | Taxonomy: Mathematical
+
+3. Adding 10 cm³ 0.1M HCl to buffer in Q2 (assume 100 cm³ buffer). New pH approximately:
+A. 4.3-4.4 (slight decrease)
+B. 4.74 (no change)
+C. 3 (large change)
+D. 7
+Answer: A
+Explanation: H⁺ reacts with CH₃COO⁻. New [acid] increases, [salt] decreases. Ratio changes: pH decreases slightly. Buffer action limits change.
+Level: 8 | Taxonomy: Analytical
+
+4. Ksp of PbCl₂ = 1.7×10⁻⁵. Calculate solubility in mol/dm³:
+A. 1.6×10⁻² M
+B. 1.7×10⁻⁵ M
+C. 4.25×10⁻³ M
+D. 8.5×10⁻³ M
+Answer: A
+Explanation: PbCl₂ ⇌ Pb²⁺ + 2Cl⁻. Ksp = s(2s)² = 4s³. s³ = 1.7×10⁻⁵/4 = 4.25×10⁻⁶. s = 1.62×10⁻². Stoichiometric Ksp.
+Level: 8 | Taxonomy: Mathematical
+
+5. If 0.1M NaCl added to saturated AgCl (Ksp=1.8×10⁻¹⁰), solubility of AgCl:
+A. Decreases significantly (common ion effect)
+B. Increases
+C. Unchanged
+D. AgCl dissolves completely
+Answer: A
+Explanation: [Cl⁻] from NaCl >> solubility. [Ag⁺] = Ksp/[Cl⁻] = 1.8×10⁻¹⁰/0.1 = 1.8×10⁻⁹ M (much less than without NaCl). Common ion suppression.
+Level: 8 | Taxonomy: Analytical
+
+6. E° for Zn²⁺/Zn = -0.76V, Cu²⁺/Cu = +0.34V. For cell Zn|Zn²⁺(0.01M)||Cu²⁺(1M)|Cu at 25°C, calculate Ecell:
+A. 1.13 V
+B. 1.10 V
+C. 1.07 V
+D. 1.16 V
+Answer: D
+Explanation: E°cell = 0.34-(-0.76) = 1.10V. Nernst: E = E° - (0.059/n)logQ. Q = [Zn²⁺]/[Cu²⁺] = 0.01. E = 1.10 - (0.059/2)log(0.01) = 1.10 - (0.0295)(-2) = 1.10 + 0.059 = 1.16V. Nernst equation application.
+Level: 8 | Taxonomy: Mathematical
+
+7. Why does ice float on water despite both being H₂O?
+A. Ice less dense due to open hexagonal H-bonded structure
+B. Ice is warmer
+C. Pressure difference
+D. Chemical composition differs
+Answer: A
+Explanation: Maximum density at 4°C. Ice crystalline lattice has spaces. Volume expands on freezing. Anomalous property of water.
+Level: 7 | Taxonomy: Analytical
+
+8. Comparing HF, HCl, HBr, HI as acids, strongest is HI. Why, despite F being most electronegative?
+A. H-I bond weakest (largest halogen), easiest H⁺ release
+B. I most electronegative
+C. HF most stable anion
+D. Random trend
+Answer: A
+Explanation: Bond strength: H-F > H-Cl > H-Br > H-I. Acid strength inversely related to bond strength. Counterintuitive but correct trend.
+Level: 8 | Taxonomy: Analytical
+
+9. White phosphorus (P₄) stored under water because:
+A. Spontaneously flammable in air at room temperature
+B. Reacts with air slowly
+C. Water stabilizes it chemically
+D. Reduces toxicity
+Answer: A
+Explanation: Very reactive allotrope. Ignites at ~30°C in air. Water prevents contact with O₂. Safety measure.
+Level: 7 | Taxonomy: Pragmatic
+
+10. Disproportionation: Cl₂ + H₂O → HCl + HOCl. Oxidation states of Cl:
+A. 0 → -1 and +1 simultaneously
+B. 0 → -1 only
+C. 0 → +1 only
+D. No change
+Answer: A
+Explanation: Chlorine both oxidized (+1) and reduced (-1). Same element, multiple products, different oxidation states. Self-redox.
+Level: 8 | Taxonomy: Analytical
+
+11. Graphite conducts electricity but diamond doesn't because:
+A. Graphite has delocalized π-electrons (sp² with free electron)
+B. Graphite is black
+C. Diamond is transparent
+D. Size difference
+Answer: A
+Explanation: Graphite: planar layers, 3σ + 1π per C. π-electrons mobile. Diamond: sp³, all electrons in σ-bonds (localized). Structure determines properties.
+Level: 7 | Taxonomy: Analytical
+
+12. Which noble gas can form compounds?
+A. Xenon (large, low ionization energy)
+B. Helium
+C. Neon
+D. Argon
+Answer: A
+Explanation: Xe can form XeF₂, XeF₄, XeF₆ with highly electronegative F. Heavier noble gases less "inert". Exception to octet stability.
+Level: 7 | Taxonomy: Analytical
+
+13. Ammonia production: N₂ + 3H₂ ⇌ 2NH₃, ΔH = -92 kJ. Why not run at low temperature for maximum yield?
+A. Rate too slow at low T; need compromise (moderate T + catalyst)
+B. Low T favors reactants
+C. Equilibrium constant decreases
+D. No reason
+Answer: A
+Explanation: Exothermic favors low T (yield). But kinetically slow. 450°C + Fe catalyst: compromise between rate and equilibrium. Industrial optimization.
+Level: 8 | Taxonomy: Analytical
+
+14. Contact process: 2SO₂ + O₂ ⇌ 2SO₃. Why only 2 atm pressure despite Le Chatelier favoring high pressure?
+A. Diminishing returns; 98% at 2 atm, marginal gain at higher pressure vs cost/safety
+B. Equilibrium reverses above 2 atm
+C. Catalyst deactivates
+D. No benefit to pressure
+Answer: A
+Explanation: Economic optimization. Higher pressure expensive (equipment, energy). Yield increase minimal. Practical compromise.
+Level: 8 | Taxonomy: Pragmatic
+
+15. pH of 0.001M weak acid HA (Ka=1×10⁻⁵):
+A. 4
+B. 3
+C. 5
+D. 2
+Answer: A
+Explanation: [H⁺]² ≈ Ka×C = 10⁻⁵×10⁻³ = 10⁻⁸. [H⁺] = 10⁻⁴. pH = 4. Weak acid approximation.
+Level: 7 | Taxonomy: Mathematical
+
+16. Salt CH₃COONa (from weak acid + strong base) in water has pH:
+A. > 7 (basic due to hydrolysis)
+B. < 7
+C. = 7
+D. Cannot determine
+Answer: A
+Explanation: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻. Anion of weak acid hydrolyzes. Produces OH⁻. Basic solution.
+Level: 7 | Taxonomy: Analytical
+
+17. NH₄Cl (from weak base + strong acid) in water has pH:
+A. < 7 (acidic due to hydrolysis)
+B. > 7
+C. = 7
+D. Cannot determine
+Answer: A
+Explanation: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. Cation of weak base hydrolyzes. Produces H⁺. Acidic solution.
+Level: 7 | Taxonomy: Analytical
+
+18. For conjugate pair CH₃COOH/CH₃COO⁻, if Ka = 1.8×10⁻⁵, calculate Kb for CH₃COO⁻:
+A. 5.6×10⁻¹⁰
+B. 1.8×10⁻⁵
+C. 1×10⁻¹⁴
+D. 5.6×10⁻⁹
+Answer: A
+Explanation: Ka × Kb = Kw = 10⁻¹⁴. Kb = 10⁻¹⁴/(1.8×10⁻⁵) = 5.56×10⁻¹⁰. Conjugate relationship.
+Level: 7 | Taxonomy: Mathematical
+
+19. MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. If 0.02 mol MnO₄⁻ reacts, how many moles electrons transferred?
+A. 0.1 mol
+B. 0.02 mol
+C. 0.04 mol
+D. 5 mol
+Answer: A
+Explanation: Ratio 1:5. For 0.02 mol MnO₄⁻, electrons = 5×0.02 = 0.1 mol. Redox stoichiometry.
+Level: 7 | Taxonomy: Mathematical
+
+20. Which substance is amphoteric (reacts with both acids and bases)?
+A. Al(OH)₃
+B. NaCl
+C. HCl
+D. NaOH
+Answer: A
+Explanation: Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O. Al(OH)₃ + NaOH → NaAlO₂ + 2H₂O. Acts as both acid and base. Amphoteric behavior.
+Level: 7 | Taxonomy: Analytical
+
+21. Entropy change most positive for:
+A. H₂O(l) → H₂O(g)
+B. H₂O(s) → H₂O(l)
+C. 2H₂ + O₂ → 2H₂O (gas)
+D. N₂ + 3H₂ → 2NH₃
+Answer: A
+Explanation: Liquid → gas: huge disorder increase. ΔS >> 0. Phase changes: s→l→g increasing disorder.
+Level: 7 | Taxonomy: Analytical
+
+22. Alloy brass is:
+A. Cu + Zn
+B. Cu + Sn
+C. Fe + C
+D. Al + Mg
+Answer: A
+Explanation: Copper-zinc alloy. Bronze = Cu+Sn. Steel = Fe+C. Alloy composition.
+Level: 6 | Taxonomy: Administrative
+
+23. Percentage of nitrogen in NH₄NO₃. [N=14, H=1, O=16]
+A. 35%
+B. 17.5%
+C. 28%
+D. 50%
+Answer: A
+Explanation: Molar mass = 80. N mass = 28 (two N atoms). % = (28/80)×100 = 35%. Composition calculation.
+Level: 7 | Taxonomy: Mathematical
+
+24. If 50 cm³ of 0.2M H₂SO₄ neutralizes 25 cm³ NaOH, find [NaOH]:
+A. 0.8 M
+B. 0.4 M
+C. 0.2 M
+D. 1.6 M
+Answer: A
+Explanation: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Moles H₂SO₄ = 0.2×0.05 = 0.01. Moles NaOH = 0.02. M = 0.02/0.025 = 0.8M. Titration with diprotic acid.
+Level: 7 | Taxonomy: Mathematical
+
+25. Hard water contains Ca²⁺. Temporary hardness removed by:
+A. Boiling (precipitates CaCO₃ from Ca(HCO₃)₂)
+B. Adding more Ca²⁺
+C. Filtration only
+D. Freezing
+Answer: A
+Explanation: Ca(HCO₃)₂ → CaCO₃ (ppt) + H₂O + CO₂. Permanent hardness (CaSO₄) needs chemical treatment. Water softening methods.
+Level: 7 | Taxonomy: Pragmatic
+
+26. Lucas test: tertiary alcohol gives immediate turbidity because:
+A. Forms carbocation most stable (3° > 2° > 1°), rapid SN1 substitution
+B. Slowest reaction
+C. No reaction
+D. Forms aldehyde
+Answer: A
+Explanation: 3° ROH + HCl/ZnCl₂ → 3° carbocation → RCl (cloudy). 1° no reaction (SN1 unfavorable). Alcohol classification.
+Level: 8 | Taxonomy: Pragmatic
+
+27. Fehling's test positive for:
+A. Aldehydes (reducing sugars)
+B. Ketones
+C. Alcohols
+D. Alkanes
+Answer: A
+Explanation: Aldehydes reduce Cu²⁺ (blue) to Cu₂O (red ppt). Ketones don't reduce. Functional group distinction.
+Level: 7 | Taxonomy: Pragmatic
+
+28. Iodoform test (CHI₃ yellow ppt) positive for:
+A. Methyl ketones (CH₃CO-R) or ethanol
+B. All ketones
+C. All aldehydes
+D. Alkanes
+Answer: A
+Explanation: CH₃CO- or CH₃CH(OH)- structure required. Acetone, 2-propanol positive. Structural identification.
+Level: 7 | Taxonomy: Pragmatic
+
+29. Why does F₂ have lower bond energy than Cl₂ despite being more electronegative?
+A. Lone pair-lone pair repulsion in small F₂ molecule weakens bond
+B. F₂ larger
+C. Cl₂ more polar
+D. Random
+Answer: A
+Explanation: F-F bond 158 kJ/mol vs Cl-Cl 242 kJ/mol. Small size → electron cloud repulsion. Counterintuitive trend.
+Level: 8 | Taxonomy: Analytical
+
+30. Ozone layer absorbs UV radiation through:
+A. O₃ → O₂ + O (photolysis, then O + O₂ → O₃ cycle)
+B. No reaction
+C. Chemical reaction with nitrogen
+D. Reflection only
+Answer: A
+Explanation: Chapman cycle. O₃ absorbs UV-C and UV-B. Protects life. Atmospheric chemistry.
+Level: 7 | Taxonomy: Analytical
+
+31. Brown ring test for NO₃⁻: FeSO₄ + NO₃⁻ + H₂SO₄ gives brown complex:
+A. [Fe(H₂O)₅NO]²⁺
+B. Fe₂O₃
+C. FeO
+D. NO₂
+Answer: A
+Explanation: Nitrate reduced to NO. NO forms brown complex with Fe²⁺. Qualitative nitrate test.
+Level: 7 | Taxonomy: Pragmatic
+
+32. Percentage yield: Theoretical = 50g, Actual = 40g. Calculate % yield:
+A. 80%
+B. 50%
+C. 125%
+D. 20%
+Answer: A
+Explanation: % yield = (actual/theoretical)×100 = (40/50)×100 = 80%. Efficiency calculation.
+Level: 6 | Taxonomy: Mathematical
+
+33. Limiting reagent: 1 mol N₂ + 2 mol H₂ react (N₂ + 3H₂ → 2NH₃). Which is limiting?
+A. H₂ (need 3 mol but only have 2 mol)
+B. N₂
+C. Both equal
+D. Neither
+Answer: A
+Explanation: For 1 mol N₂, need 3 mol H₂. Only 2 mol available. H₂ limits reaction. N₂ in excess (0.33 mol unreacted). Stoichiometry.
+Level: 7 | Taxonomy: Analytical
+
+34. Half-life of radioactive isotope = 10 days. If start with 80g, what mass remains after 30 days?
+A. 10 g
+B. 20 g
+C. 5 g
+D. 40 g
+Answer: A
+Explanation: 30 days = 3 half-lives. Remaining = 80×(1/2)³ = 80/8 = 10g. Exponential decay.
+Level: 6 | Taxonomy: Mathematical
+
+35. Lewis acid BF₃ reacts with Lewis base NH₃ forming:
+A. H₃N→BF₃ (coordinate covalent bond)
+B. No reaction
+C. BF₄⁻ + NH₄⁺
+D. Decomposition
+Answer: A
+Explanation: NH₃ donates lone pair to empty B orbital. Dative bond. Lewis acid-base adduct.
+Level: 7 | Taxonomy: Analytical
